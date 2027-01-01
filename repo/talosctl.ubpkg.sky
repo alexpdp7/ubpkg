@@ -14,4 +14,4 @@ arch_str = {
 
 asset = release.get_asset_url("talosctl-{os_str}-{arch_str}".format(os_str=os_str, arch_str=arch_str))
 
-install_binary(download_asset(asset, 128*1024*1024), "talosctl")
+install_binary(download_asset(asset, 256*1024*1024), "talosctl")
